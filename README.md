@@ -8,21 +8,21 @@ I build responsive web experiences with React and Next.js, with a particular int
 
 ## Selected projects
 
-### H1CCUP · Apparel storefront
+### 🧥 H1CCUP · Apparel storefront
 
 A fashion storefront with a WebGL winter intro, an interactive clothing rail, a filterable collection, and a shopping bag that persists across visits.
 
 **React · TypeScript · WebGL · Motion**  
 [Live demo](https://apparel-system-pied.vercel.app/brand.html) · [Source code](https://github.com/devrajpillay/apparel-system)
 
-### Food Delivery · Ordering app
+### 🍽️ Food Delivery · Ordering app
 
 A food ordering app with cuisine browsing, a cart, order history, and an admin interface. The frontend uses GSAP and Lenis for scroll animation.
 
 **React · Node.js · Express · MongoDB**  
 [Live demo](https://food-delivery-dusky-eta.vercel.app/) · [Source code](https://github.com/devrajpillay/FOOD-DELIVERY)
 
-### Jewelry storefront
+### 💎 Jewelry storefront
 
 A storefront prototype with category pages, product filters, sorting, and a vertical carousel.
 
