@@ -1,6 +1,6 @@
 # Devraj Pillay
 
-**IT undergraduate focused on frontend and full-stack web development**
+**CS POSTgraduate focused on frontend and full-stack web development**
 
 I build responsive web experiences with React and Next.js, with a particular interest in interface design and animation. My full-stack development internship at Medkon gave me experience working on real-world projects. I’m continuing to explore GSAP timelines and scroll animations.
 
